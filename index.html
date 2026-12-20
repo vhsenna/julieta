@@ -80,19 +80,11 @@ figure{margin:0}
 .item p{color:var(--soft);margin:10px auto 0;max-width:28em;text-wrap:balance}
 
 .about{background:var(--paper);border-block:1px solid var(--line)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
-@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.about .wrap{max-width:760px;text-align:center}
 .about h2{font-size:clamp(34px,4vw,46px);font-style:italic;margin-bottom:20px}
-.about p{margin:0 0 14px;max-width:34em}
-.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.about p{margin:0 auto 14px;max-width:34em;text-wrap:pretty}
+.skills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px;padding:0;list-style:none}
 .skills li{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px}
-.tl{list-style:none;margin:0;padding:0}
-.tl>li{display:block;padding:18px 0;border-top:1px solid var(--line)}
-.tl>li:last-child{border-bottom:1px solid var(--line)}
-.tl span{display:block;color:var(--accent);font-size:14px;margin-bottom:6px;white-space:nowrap}
-.tl h3{font-size:22px}
-.tl p{margin:4px 0 0;color:var(--soft);font-size:15px}
-.tl em{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:4px}
 .note{font-size:13px;color:var(--soft);font-style:italic;margin-top:18px}
 
 .contact{text-align:center}
@@ -141,24 +133,13 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
 
 <section class="band about" id="sobre-mi">
   <div class="wrap">
-    <div>
-      <h2>Sobre mí</h2>
-      <p>Soy pastelera argentina, apasionada por los sabores clásicos y por el detalle en cada terminación. Trabajo con recetas propias, tiempos de horneado cuidados e ingredientes frescos.</p>
-      <p>Disfruto tanto de la producción diaria de una pastelería como del desarrollo de nuevas recetas, y me adapto con facilidad a equipos de cocina y a volúmenes de pedidos variables.</p>
-      <ul class="skills">
-        <li>Tortas clásicas y de cumpleaños</li><li>Tartas y masas sablée</li><li>Mousses y cheesecakes</li><li>Budines</li><li>Cookies y alfajores</li><li>Decoración con chocolate y merengue</li><li>Opciones veganas</li><li>Mesas dulces para eventos</li><li>Cocina salada y menú ejecutivo</li><li>Producción y control de stock</li>
-      </ul>
-    </div>
-    <div>
-      <h2>Experiencia</h2>
-      <ol class="tl">
-        <li><span>jun – dic 2026</span><div><h3>Cocinera a cargo y pastelera</h3><em>La Nelly · Venado Tuerto, Santa Fe</em></div></li>
-        <li><span>dic 2025 – may 2026</span><div><h3>Pastelera y cajera</h3><em>Vitta Bake Shop · Ushuaia, Tierra del Fuego</em></div></li>
-        <li><span>jul 2024 – sep 2025</span><div><h3>Camarera y pastelera</h3><em>La Gata Cafetería · Cuenca, Ecuador</em></div></li>
-        <li><span>mar 2015 – ago 2020</span><div><h3>Pastelera y cajera</h3><em>A Punto Caramelo · Venado Tuerto, Santa Fe</em></div></li>
-      </ol>
-      <p class="note">Referencias laborales disponibles en el CV.</p>
-    </div>
+    <h2>Sobre mí</h2>
+    <p>Soy pastelera argentina, con 12 años de trayectoria en casas de té, pastelerías, cafeterías y emprendimientos propios. Me formé como Profesional Gastronómica y me especialicé en repostería con diversos cursos.</p>
+    <p>Me gustan el trabajo prolijo, los sabores clásicos y el detalle en cada terminación.</p>
+    <ul class="skills">
+      <li>Tortas clásicas y de cumpleaños</li><li>Tartas y masas sablée</li><li>Mousses y cheesecakes</li><li>Budines</li><li>Cookies y alfajores</li><li>Decoración con chocolate y merengue</li><li>Opciones veganas</li><li>Mesas dulces para eventos</li><li>Cocina salada y menú ejecutivo</li><li>Producción y control de stock</li>
+    </ul>
+    <p class="note">Trayectoria completa y referencias en el CV.</p>
   </div>
 </section>
 
