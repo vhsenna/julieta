@@ -37,7 +37,7 @@ nav a:hover{color:var(--ink)}
 
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:center}
 .hero h1{font-size:clamp(44px,7vw,84px);font-style:italic;font-weight:500}
-.hero .role{font-size:17px;color:var(--soft);margin:14px 0 0}
+.hero .role{font-size:17px;color:var(--soft);margin:14px 0 0;text-wrap:balance}
 .hero .txt{text-align:center}
 .hero .rule{margin:22px auto 0}
 .hero p.lead{font:400 clamp(19px,2vw,22px)/1.45 Newsreader,Georgia,serif;max-width:30em;margin:26px auto 30px}
@@ -82,6 +82,7 @@ figure{margin:0}
 .note{font-size:13px;color:var(--soft);font-style:italic;margin-top:18px}
 
 .contact{text-align:center}
+.contact .head{margin-bottom:28px}
 .contact .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;max-width:680px;margin:8px auto 0}
 @media(max-width:560px){.contact .list{grid-template-columns:minmax(0,1fr)}}
 .contact .list strong{overflow-wrap:anywhere}
@@ -104,7 +105,7 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
   <div class="wrap">
     <div class="txt">
       <h1>Julieta Belén</h1>
-      <p class="role">Pastelera argentina · Disponible para trabajar en Ushuaia<br>Tortas, budines y pastelería de autor</p>
+      <p class="role">Pastelera argentina · Tortas, budines y pastelería de autor</p>
       <div class="rule"><i></i></div>
       <p class="lead">Hago pastelería artesanal con técnica precisa y producto de calidad: tortas clásicas, budines y postres pensados para que cada porción se vea y se disfrute como debe.</p>
       <div class="btns"><a class="btn" href="#creaciones">Ver creaciones</a><a class="btn ghost" href="#contacto">Contacto</a></div>
@@ -152,7 +153,6 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
     <div class="head">
       <h2>Contacto</h2>
       <div class="rule"><i></i></div>
-      <p>Disponible para mudarme a Ushuaia e incorporarme a un equipo de pastelería.</p>
     </div>
     <div class="list">
       <div><small>Email</small><strong>julietabelenagustin@icloud.com</strong></div>
@@ -183,7 +183,7 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
       { img:'n/lemon-pie.webp', w:763, h:797, name:'Lemon pie', desc:'Masa sablée, crema de limón y picos de merengue.' },
       { img:'n/lemon-pie-veggie.webp', w:686, h:504, name:'Lemon pie veggie', desc:'Crema de limón y flor de merengue, sin ingredientes de origen animal.' },
       { img:'n/tarta-toffee.webp', w:807, h:812, name:'Tarta toffee', desc:'Ganache de chocolate con rosetas de dulce de leche.' },
-      { img:'n/tarta-patagonica.webp', w:576, h:442, name:'Tarta patagónica', desc:'Masa sablée, dulce de leche y frutos rojos frescos.' },
+      { img:'n/tarta-patagonica.webp', w:576, h:442, name:'Tarta patagónica', desc:'Masa sablée, mousse de chocolate y moras.' },
       { img:'n/tarta-frutos-rojos.webp', w:632, h:502, name:'Tarta de frutos rojos', desc:'Versión veggie: frutos rojos, crema vegetal y chocolate.' }
     ]},
     { name:'Mousses y postres', items:[
