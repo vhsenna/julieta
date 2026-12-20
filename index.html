@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julieta Belén · Pastelera</title>
+<meta name="claude:search" content="Portfolio personal de una pastelera con fotos de sus tortas, tartas, mousses, budines y galletas agrupadas por categoría, una presentación breve, experiencia y datos de contacto. Diseño minimalista de fondo blanco cálido, tipografía serif elegante y fotos de producto recortadas, al estilo de un menú de pastelería artesanal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f3ef;--paper:#faf9f6;--ink:#1d1b18;--soft:#5d574f;--line:#d9d5cc;--accent:#8a4a1c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.rule{display:flex;align-items:center;gap:6px;width:180px;margin:18px auto 0}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--ink);opacity:.7}
+.rule i{width:5px;height:5px;border-radius:50%;background:var(--ink)}
+.photo{filter:drop-shadow(0 14px 18px rgba(60,40,20,.16))}
+.photo.edge{-webkit-mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent),linear-gradient(to bottom,#000 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent),linear-gradient(to bottom,#000 90%,transparent);mask-composite:intersect}
+.photo.old{filter:none;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse at center,#000 60%,transparent 71%);mask-image:radial-gradient(ellipse at center,#000 60%,transparent 71%)}
+.hero figure img{margin-inline:auto;max-height:560px;width:auto}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+nav b{font:italic 500 22px Newsreader,Georgia,serif}
+nav div{display:flex;gap:4px 20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;color:var(--soft);padding:10px 0}
+nav a:hover{color:var(--ink)}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);font-style:italic;font-weight:500}
+.hero .role{font-size:17px;color:var(--soft);margin:14px 0 0}
+.hero .txt{text-align:center}
+.hero .rule{margin:22px auto 0}
+.hero p.lead{font:400 clamp(19px,2vw,22px)/1.45 Newsreader,Georgia,serif;max-width:30em;margin:26px auto 30px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:8px}
+.btns{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}.btns .btn.ghost{margin-left:0}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1}}
+figure{margin:0}
+
+.head{text-align:center;margin-bottom:clamp(32px,5vw,64px)}
+.head h2{font-size:clamp(36px,5vw,52px);font-style:italic;font-weight:500}
+.head p{margin:20px auto 0;color:var(--soft);max-width:44em;text-wrap:balance}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(36px,4vw,56px) clamp(24px,3vw,40px)}
+.item{text-align:center}
+.item .pic{height:clamp(200px,22vw,270px);display:flex;align-items:flex-end;justify-content:center}
+.item .pic img.full{border-radius:14px;max-height:100%}
+.group{margin-top:clamp(48px,6vw,88px)}.group:first-of-type{margin-top:0}
+.group>h3{text-align:center;font-size:clamp(28px,3.5vw,38px);font-style:italic;margin-bottom:clamp(24px,3vw,40px)}
+.group>h3::after{content:"";display:block;width:48px;height:1px;background:var(--ink);opacity:.6;margin:14px auto 0}
+.item .pic img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
+.item h3{font-size:30px;margin-top:14px}
+.item .cat{font-size:13px;color:var(--accent);margin-top:6px;letter-spacing:.02em}
+.item p{color:var(--soft);margin:10px auto 0;max-width:28em;text-wrap:balance}
+
+.about{background:var(--paper);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.about h2{font-size:clamp(34px,4vw,46px);font-style:italic;margin-bottom:20px}
+.about p{margin:0 0 14px;max-width:34em}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.skills li{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px}
+.tl{list-style:none;margin:0;padding:0}
+.tl>li{display:block;padding:18px 0;border-top:1px solid var(--line)}
+.tl>li:last-child{border-bottom:1px solid var(--line)}
+.tl span{display:block;color:var(--accent);font-size:14px;margin-bottom:6px;white-space:nowrap}
+.tl h3{font-size:22px}
+.tl p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.tl em{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:4px}
+.tl ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+.tl ul li{padding:2px 0}
+.note{font-size:13px;color:var(--soft);font-style:italic;margin-top:18px}
+
+.contact{text-align:center}
+.contact .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;max-width:680px;margin:8px auto 0}
+@media(max-width:560px){.contact .list{grid-template-columns:minmax(0,1fr)}}
+.contact .list strong{overflow-wrap:anywhere}
+.contact .list div{display:grid;gap:4px;justify-items:center;text-align:center}
+.contact small{font-size:13px;color:var(--soft)}
+.contact .list a,.contact .list strong{font:400 22px Newsreader,Georgia,serif;text-decoration:none}
+.contact .list a:hover{text-decoration:underline}
+footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <b>Julieta Belén</b>
+    <div><a href="#creaciones">Creaciones</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div>
+  </div>
+</nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Julieta Belén</h1>
+      <p class="role">Pastelera argentina · Disponible para trabajar en Ushuaia<br>Tortas, budines y pastelería de autor</p>
+      <div class="rule"><i></i></div>
+      <p class="lead">Hago pastelería artesanal con técnica precisa y producto de calidad: tortas clásicas, budines y postres pensados para que cada porción se vea y se disfrute como debe.</p>
+      <div class="btns"><a class="btn" href="#creaciones">Ver creaciones</a><a class="btn ghost" href="#contacto">Contacto</a></div>
+    </div>
+    <figure><img class="photo" src="img/n/lemon-pie.webp" alt="Lemon pie visto desde arriba, cubierto de picos de merengue" width="763" height="797" fetchpriority="high"></figure>
+  </div>
+</header>
+
+<section class="band" id="creaciones">
+  <div class="wrap">
+    <div class="head">
+      <h2>Creaciones</h2>
+      <div class="rule"><i></i></div>
+      <p>Una selección de piezas elaboradas por mí, de principio a fin.</p>
+    </div>
+    <div id="groups"></div>
+  </div>
+</section>
+
+<section class="band about" id="sobre-mi">
+  <div class="wrap">
+    <div>
+      <h2>Sobre mí</h2>
+      <p>Soy pastelera argentina, apasionada por los sabores clásicos y por el detalle en cada terminación. Trabajo con recetas propias, tiempos de horneado cuidados e ingredientes frescos.</p>
+      <p>Disfruto tanto de la producción diaria de una pastelería como del desarrollo de nuevas recetas, y me adapto con facilidad a equipos de cocina y a volúmenes de pedidos variables.</p>
+      <ul class="skills">
+        <li>Tortas clásicas y de cumpleaños</li><li>Tartas y masas sablée</li><li>Mousses y cheesecakes</li><li>Budines</li><li>Cookies y alfajores</li><li>Decoración con chocolate y merengue</li><li>Opciones veganas</li><li>Mesas dulces para eventos</li><li>Cocina salada y menú ejecutivo</li><li>Producción y control de stock</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Experiencia</h2>
+      <ol class="tl">
+        <li><span>jun – dic 2026</span><div><h3>Cocinera a cargo y pastelera</h3><em>La Nelly Restaurante · Venado Tuerto, Santa Fe</em><ul><li>Elaboración de carnes, pastas y platos de diversa complejidad.</li><li>Producción diaria de viandas y menú ejecutivo.</li><li>Elaboración de pastelería, postres y productos dulces.</li><li>Organización y planificación de la producción gastronómica.</li></ul></div></li>
+        <li><span>dic 2025 – may 2026</span><div><h3>Pastelera y cajera</h3><em>Vitta's Bake Shop · Ushuaia, Tierra del Fuego</em><ul><li>Producción de pastelería y control de stock.</li><li>Atención en salón como camarera.</li><li>Manejo de caja, cobros y cierre diario.</li><li>Preparación de café y bebidas.</li></ul></div></li>
+        <li><span>jul 2024 – sep 2025</span><div><h3>Camarera y pastelera</h3><em>La Gata Cafetería · Cuenca, Ecuador</em><ul><li>Producción de pastelería y control de stock.</li><li>Atención en salón como camarera.</li><li>Manejo de caja, cobros y cierre diario.</li></ul></div></li>
+        <li><span>mar 2015 – ago 2020</span><div><h3>Pastelera y cajera</h3><em>A Punto Caramelo, Casa de Té · Venado Tuerto, Santa Fe</em><ul><li>Producción de pastelería y control de stock.</li><li>Atención en salón como camarera.</li><li>Manejo de caja, cobros y cierre diario.</li></ul></div></li>
+      </ol>
+      <p class="note">Referencias laborales disponibles en el CV.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contacto">
+  <div class="wrap">
+    <div class="head">
+      <h2>Contacto</h2>
+      <div class="rule"><i></i></div>
+      <p>Disponible para mudarme a Ushuaia e incorporarme a un equipo de pastelería.</p>
+    </div>
+    <div class="list">
+      <div><small>Email</small><strong>julietabelenagustin@icloud.com</strong></div>
+      <div><small>WhatsApp</small><strong>+54 9 11 6822-0762</strong></div>
+    </div>
+  </div>
+</section>
+
+<footer>© Julieta Belén · Pastelería artesanal</footer>
+
+<script>
+{
+  const groups = [
+    { name:'Tortas', items:[
+      { img:'n/torta-matilda.webp', w:751, h:595, name:'Torta Matilda', desc:'Bizcochuelo de chocolate en capas, relleno y cubierta de ganache.' },
+      { img:'n/torta-moka.webp', w:864, h:738, name:'Torta Moka', desc:'Crema de café, frutos secos picados y rulos de chocolate.' },
+      { img:'n/rogel.webp', w:900, h:697, name:'Rogel con merengue', desc:'Capas finas y crocantes con dulce de leche, coronadas con merengue flameado.' },
+      { img:'n/selva-negra.webp', w:753, h:644, name:'Selva negra', desc:'Chocolate, crema, cerezas y virutas de chocolate.' },
+      { img:'n/torta-candy.webp', w:718, h:651, name:'Torta Candy', desc:'Chocolate, crema de chocolate y golosinas de colores.' },
+      { img:'torta-vasca.jpg', w:902, h:597, old:1, name:'Torta Vasca', desc:'Estilo San Sebastián: superficie bien caramelizada y centro cremoso.' },
+      { img:'n/tarta-ricotta.webp', w:790, h:497, name:'Torta de Ricota', desc:'Masa sablée dorada con relleno de ricota suave y azúcar impalpable.' }
+    ]},
+    { name:'Tartas', items:[
+      { img:'n/tartas-estacion.webp', w:805, h:510, name:'Tarta frutal de estación', desc:'Frutas frescas en espiral sobre crema y masa sablée.' },
+      { img:'n/tarta-cerezas.webp', w:847, h:680, name:'Tarta de cerezas', desc:'Cerezas enteras sobre crema, con un toque de azúcar impalpable.' },
+      { img:'n/tarta-frutilla.webp', w:679, h:437, name:'Tarta de frutillas', desc:'Masa sablée, crema y frutillas frescas en abanico.' },
+      { img:'n/tartita-frutillas.webp', s:.7, w:767, h:574, name:'Tartita de frutillas', desc:'La versión individual, con crema y frutillas frescas.' },
+      { img:'n/lemon-pie.webp', w:763, h:797, name:'Lemon pie', desc:'Masa sablée, crema de limón y picos de merengue.' },
+      { img:'n/lemon-pie-veggie.webp', w:686, h:504, name:'Lemon pie veggie', desc:'Crema de limón y flor de merengue, sin ingredientes de origen animal.' },
+      { img:'n/tarta-toffee.webp', w:807, h:812, name:'Tarta toffee', desc:'Ganache de chocolate con rosetas de dulce de leche.' },
+      { img:'n/tarta-patagonica.webp', w:576, h:442, name:'Tarta patagónica', desc:'Masa sablée, dulce de leche y frutos rojos frescos.' },
+      { img:'n/tarta-frutos-rojos.webp', w:632, h:502, name:'Tarta de frutos rojos', desc:'Versión veggie: frutos rojos, crema vegetal y chocolate.' }
+    ]},
+    { name:'Mousses y postres', items:[
+      { img:'n/cheesecake-limon.webp', w:735, h:564, name:'Cheesecake de limón', desc:'Crema de limón sobre base de chocolate, con rodajas de limón.' },
+      { img:'n/cheesecake-limon-mini.webp', w:712, h:789, name:'Mini cheesecake de limón', desc:'Porción individual con crema y limón fresco.' },
+      { img:'n/mousse-frutillas.webp', w:609, h:567, name:'Mousse de frutillas', desc:'Mousse de frutillas sobre base de chocolate, con crema y frutillas.' }
+    ]},
+    { name:'Budines', items:[
+      { img:'n/budin-zanahoria.webp', w:780, h:484, name:'Zanahoria y nuez', desc:'Budín húmedo con glaseado y nueces tostadas.' },
+      { img:'n/budin-naranja.webp', w:788, h:513, name:'Naranja', desc:'Glaseado cítrico y cáscaras de naranja confitadas.' },
+      { img:'n/carrot-cake.webp', w:757, h:900, name:'Carrot cake', desc:'Frosting de queso crema y cáscaras de naranja confitadas.' },
+      { img:'n/budin-chocolate.webp', w:530, h:432, name:'Budín de chocolate', desc:'Cubierto con rosetas de crema de chocolate.' }
+    ]},
+    { name:'Pequeños', items:[
+      { img:'n/brownie.webp', w:804, h:521, name:'Brownie', desc:'Con dulce de leche, merengue y flores comestibles.' },
+      { img:'n/cookie-kinder.webp', w:760, h:665, name:'Cookie Kinder', desc:'Masa de vainilla con chocolate Kinder y hilos de chocolate.' },
+      { img:'n/cookie-pistacho.webp', w:712, h:496, name:'Cookie de pistacho', desc:'Rellena de chocolate blanco y cubierta con pistachos.' },
+      { img:'n/cookie-nutella.webp', w:900, h:566, name:'Cookie de Nutella', desc:'Masa dorada con centro de Nutella.' }
+    ]}
+  ];
+  document.getElementById('groups').innerHTML = groups.map(g => `
+    <div class="group"><h3>${g.name}</h3><div class="grid">${g.items.map(i => `
+      <article class="item">
+        <div class="pic"><img class="${i.full ? 'full' : 'photo' + (i.old ? ' old' : '') + (i.edge ? ' edge' : '')}" src="img/${i.img}"${i.s ? ` style="max-width:${i.s*100}%;max-height:${i.s*100}%"` : ''} alt="${i.name}" width="${i.w}" height="${i.h}" loading="lazy"></div>
+        <h3>${i.name}</h3>
+        <p>${i.desc}</p>
+      </article>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
