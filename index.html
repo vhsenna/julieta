@@ -4,7 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Julieta Belén · Pastelera</title>
-<meta name="claude:search" content="Portfolio personal de una pastelera con fotos de sus tortas, tartas, mousses, budines y galletas agrupadas por categoría, una presentación breve, experiencia y datos de contacto. Diseño minimalista de fondo blanco cálido, tipografía serif elegante y fotos de producto recortadas, al estilo de un menú de pastelería artesanal.">
+<meta name="description" content="Portfolio de Julieta Belén, pastelera argentina: tortas, tartas, mousses, budines y cookies hechos por ella, experiencia y contacto.">
+<link rel="canonical" href="https://vhsenna.github.io/julieta/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Julieta Belén · Pastelera">
+<meta property="og:title" content="Julieta Belén · Pastelera">
+<meta property="og:description" content="Tortas, tartas, mousses, budines y cookies hechos por mí. Mirá mis creaciones, mi experiencia y cómo contactarme.">
+<meta property="og:url" content="https://vhsenna.github.io/julieta/">
+<meta property="og:image" content="https://vhsenna.github.io/julieta/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Julieta Belén, pastelera: torta de chocolate, tarta frutal y rogel con merengue">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#f4f3ef">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -51,8 +67,8 @@ figure{margin:0}
 .head h2{font-size:clamp(36px,5vw,52px);font-style:italic;font-weight:500}
 .head p{margin:20px auto 0;color:var(--soft);max-width:44em;text-wrap:balance}
 
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(36px,4vw,56px) clamp(24px,3vw,40px)}
-.item{text-align:center}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(36px,4vw,56px) clamp(24px,3vw,40px)}
+.item{text-align:center;flex:0 1 360px}
 .item .pic{height:clamp(200px,22vw,270px);display:flex;align-items:flex-end;justify-content:center}
 .item .pic img.full{border-radius:14px;max-height:100%}
 .group{margin-top:clamp(48px,6vw,88px)}.group:first-of-type{margin-top:0}
@@ -83,11 +99,11 @@ figure{margin:0}
 .contact .head{margin-bottom:28px}
 .contact .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;max-width:680px;margin:8px auto 0}
 @media(max-width:560px){.contact .list{grid-template-columns:minmax(0,1fr)}}
-.contact .list strong{overflow-wrap:anywhere}
+.contact .list a{overflow-wrap:anywhere;text-decoration-thickness:1px;text-underline-offset:4px}
 .contact .list div{display:grid;gap:4px;justify-items:center;text-align:center}
 .contact small{font-size:13px;color:var(--soft)}
-.contact .list a,.contact .list strong{font:400 22px Newsreader,Georgia,serif;text-decoration:none}
-.contact .list a:hover{text-decoration:underline}
+.contact .list a{font:400 22px Newsreader,Georgia,serif;text-decoration:underline;text-decoration-color:var(--line)}
+.contact .list a:hover{text-decoration-color:currentColor}
 footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -136,10 +152,10 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
     <div>
       <h2>Experiencia</h2>
       <ol class="tl">
-        <li><span>jun – dic 2026</span><div><h3>Cocinera a cargo y pastelera</h3><em>La Nelly Restaurante · Venado Tuerto, Santa Fe</em></div></li>
-        <li><span>dic 2025 – may 2026</span><div><h3>Pastelera y cajera</h3><em>Vitta's Bake Shop · Ushuaia, Tierra del Fuego</em></div></li>
+        <li><span>jun – dic 2026</span><div><h3>Cocinera a cargo y pastelera</h3><em>La Nelly · Venado Tuerto, Santa Fe</em></div></li>
+        <li><span>dic 2025 – may 2026</span><div><h3>Pastelera y cajera</h3><em>Vitta Bake Shop · Ushuaia, Tierra del Fuego</em></div></li>
         <li><span>jul 2024 – sep 2025</span><div><h3>Camarera y pastelera</h3><em>La Gata Cafetería · Cuenca, Ecuador</em></div></li>
-        <li><span>mar 2015 – ago 2020</span><div><h3>Pastelera y cajera</h3><em>A Punto Caramelo, Casa de Té · Venado Tuerto, Santa Fe</em></div></li>
+        <li><span>mar 2015 – ago 2020</span><div><h3>Pastelera y cajera</h3><em>A Punto Caramelo · Venado Tuerto, Santa Fe</em></div></li>
       </ol>
       <p class="note">Referencias laborales disponibles en el CV.</p>
     </div>
@@ -153,8 +169,8 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
       <div class="rule"><i></i></div>
     </div>
     <div class="list">
-      <div><small>Email</small><strong>julietabelenagustin@icloud.com</strong></div>
-      <div><small>WhatsApp</small><strong>+54 9 11 6822-0762</strong></div>
+      <div><small>Email</small><a href="mailto:julietabelenagustin@icloud.com">julietabelenagustin@icloud.com</a></div>
+      <div><small>WhatsApp</small><a href="https://wa.me/5491168220762" target="_blank" rel="noopener">+54 9 11 6822-0762</a></div>
     </div>
   </div>
 </section>
@@ -168,10 +184,10 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
       { img:'n/torta-matilda.webp', w:751, h:595, name:'Torta Matilda', desc:'Bizcochuelo de chocolate en capas, relleno y cubierta de ganache.' },
       { img:'n/torta-moka.webp', w:864, h:738, name:'Torta Moka', desc:'Crema de café, frutos secos picados y rulos de chocolate.' },
       { img:'n/rogel.webp', w:900, h:697, name:'Rogel con merengue', desc:'Capas finas y crocantes con dulce de leche, coronadas con merengue flameado.' },
-      { img:'n/selva-negra.webp', w:753, h:644, name:'Selva negra', desc:'Chocolate, crema, cerezas y virutas de chocolate.' },
+      { img:'n/selva-negra.webp', w:753, h:644, name:'Selva Negra', desc:'Chocolate, crema, cerezas y virutas de chocolate.' },
       { img:'n/torta-candy.webp', w:718, h:651, name:'Torta Candy', desc:'Chocolate, crema de chocolate y golosinas de colores.' },
-      { img:'torta-vasca.jpg', w:902, h:597, old:1, name:'Torta Vasca', desc:'Estilo San Sebastián: superficie bien caramelizada y centro cremoso.' },
-      { img:'n/tarta-ricotta.webp', w:790, h:497, name:'Torta de Ricota', desc:'Masa sablée dorada con relleno de ricota suave y azúcar impalpable.' }
+      { img:'torta-vasca.jpg', w:902, h:597, old:1, name:'Torta vasca', desc:'Estilo San Sebastián: superficie bien caramelizada y centro cremoso.' },
+      { img:'n/tarta-ricotta.webp', w:790, h:497, name:'Torta de ricota', desc:'Masa sablée dorada con relleno de ricota suave y azúcar impalpable.' }
     ]},
     { name:'Tartas', items:[
       { img:'n/tartas-estacion.webp', w:805, h:510, name:'Tarta frutal de estación', desc:'Frutas frescas en espiral sobre crema y masa sablée.' },
@@ -179,10 +195,10 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
       { img:'n/tarta-frutilla.webp', w:679, h:437, name:'Tarta de frutillas', desc:'Masa sablée, crema y frutillas frescas en abanico.' },
       { img:'n/tartita-frutillas.webp', s:.7, w:767, h:574, name:'Tartita de frutillas', desc:'La versión individual, con crema y frutillas frescas.' },
       { img:'n/lemon-pie.webp', w:763, h:797, name:'Lemon pie', desc:'Masa sablée, crema de limón y picos de merengue.' },
-      { img:'n/lemon-pie-veggie.webp', w:686, h:504, name:'Lemon pie veggie', desc:'Crema de limón y flor de merengue, sin ingredientes de origen animal.' },
+      { img:'n/lemon-pie-veggie.webp', w:686, h:504, name:'Lemon pie vegano', desc:'Crema de limón y flor de merengue, sin ingredientes de origen animal.' },
       { img:'n/tarta-toffee.webp', w:807, h:812, name:'Tarta toffee', desc:'Ganache de chocolate con rosetas de dulce de leche.' },
       { img:'n/tarta-patagonica.webp', w:576, h:442, name:'Tarta patagónica', desc:'Masa sablée, mousse de chocolate y moras.' },
-      { img:'n/tarta-frutos-rojos.webp', w:632, h:502, name:'Tarta de frutos rojos', desc:'Versión veggie: frutos rojos, crema vegetal y chocolate.' }
+      { img:'n/tarta-frutos-rojos.webp', w:632, h:502, name:'Tarta de frutos rojos', desc:'Versión vegana: frutos rojos, crema vegetal y chocolate.' }
     ]},
     { name:'Mousses y postres', items:[
       { img:'n/cheesecake-limon.webp', w:735, h:564, name:'Cheesecake de limón', desc:'Crema de limón sobre base de chocolate, con rodajas de limón.' },
@@ -190,8 +206,8 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
       { img:'n/mousse-frutillas.webp', w:609, h:567, name:'Mousse de frutillas', desc:'Mousse de frutillas sobre base de chocolate, con crema y frutillas.' }
     ]},
     { name:'Budines', items:[
-      { img:'n/budin-zanahoria.webp', w:780, h:484, name:'Zanahoria y nuez', desc:'Budín húmedo con glaseado y nueces tostadas.' },
-      { img:'n/budin-naranja.webp', w:788, h:513, name:'Naranja', desc:'Glaseado cítrico y cáscaras de naranja confitadas.' },
+      { img:'n/budin-zanahoria.webp', w:780, h:484, name:'Budín de zanahoria y nuez', desc:'Budín húmedo con glaseado y nueces tostadas.' },
+      { img:'n/budin-naranja.webp', w:788, h:513, name:'Budín de naranja', desc:'Glaseado cítrico y cáscaras de naranja confitadas.' },
       { img:'n/carrot-cake.webp', w:757, h:900, name:'Carrot cake', desc:'Frosting de queso crema y cáscaras de naranja confitadas.' },
       { img:'n/budin-chocolate.webp', w:530, h:432, name:'Budín de chocolate', desc:'Cubierto con rosetas de crema de chocolate.' }
     ]},
