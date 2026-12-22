@@ -41,7 +41,6 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.05;m
 .rule i{width:5px;height:5px;border-radius:50%;background:var(--ink)}
 .photo{filter:drop-shadow(0 14px 18px rgba(60,40,20,.16))}
 .photo.edge{-webkit-mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent),linear-gradient(to bottom,#000 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent),linear-gradient(to bottom,#000 90%,transparent);mask-composite:intersect}
-.photo.old{filter:none;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse at center,#000 60%,transparent 71%);mask-image:radial-gradient(ellipse at center,#000 60%,transparent 71%)}
 .hero figure img{margin-inline:auto;max-height:560px;width:auto}
 
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
@@ -116,7 +115,7 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
       <p class="lead">Hago pastelería artesanal con técnica precisa y producto de calidad: tortas clásicas, budines y postres pensados para que cada porción se vea y se disfrute como debe.</p>
       <div class="btns"><a class="btn" href="#creaciones">Ver creaciones</a><a class="btn ghost" href="#contacto">Contacto</a></div>
     </div>
-    <figure><img class="photo" src="img/n/lemon-pie.webp" alt="Lemon pie visto desde arriba, cubierto de picos de merengue" width="763" height="797" fetchpriority="high"></figure>
+    <figure><img class="photo" src="img/photos/lemon-pie.webp" alt="Lemon pie visto desde arriba, cubierto de picos de merengue" width="763" height="797" fetchpriority="high"></figure>
   </div>
 </header>
 
@@ -161,48 +160,48 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px 40px
 {
   const groups = [
     { name:'Tortas', items:[
-      { img:'n/torta-matilda.webp', w:751, h:595, name:'Torta Matilda', desc:'Bizcochuelo de chocolate en capas, relleno y cubierta de ganache.' },
-      { img:'n/torta-moka.webp', w:864, h:738, name:'Torta Moka', desc:'Crema de café, frutos secos picados y rulos de chocolate.' },
-      { img:'n/rogel.webp', w:900, h:697, name:'Rogel con merengue', desc:'Capas finas y crocantes con dulce de leche, coronadas con merengue flameado.' },
-      { img:'n/selva-negra.webp', w:753, h:644, name:'Selva Negra', desc:'Chocolate, crema, cerezas y virutas de chocolate.' },
-      { img:'n/torta-candy.webp', w:718, h:651, name:'Torta Candy', desc:'Chocolate, crema de chocolate y golosinas de colores.' },
-      { img:'torta-vasca.jpg', w:902, h:597, old:1, name:'Torta vasca', desc:'Estilo San Sebastián: superficie bien caramelizada y centro cremoso.' },
-      { img:'n/tarta-ricotta.webp', w:790, h:497, name:'Torta de ricota', desc:'Masa sablée dorada con relleno de ricota suave y azúcar impalpable.' }
+      { img:'photos/torta-matilda.webp', w:751, h:595, name:'Torta Matilda', desc:'Bizcochuelo de chocolate en capas, relleno y cubierta de ganache.' },
+      { img:'photos/torta-moka.webp', w:864, h:738, name:'Torta Moka', desc:'Crema de café, frutos secos picados y rulos de chocolate.' },
+      { img:'photos/rogel.webp', w:900, h:697, name:'Rogel con merengue', desc:'Capas finas y crocantes con dulce de leche, coronadas con merengue flameado.' },
+      { img:'photos/selva-negra.webp', w:753, h:644, name:'Selva Negra', desc:'Chocolate, crema, cerezas y virutas de chocolate.' },
+      { img:'photos/torta-candy.webp', w:718, h:651, name:'Torta Candy', desc:'Chocolate, crema de chocolate y golosinas de colores.' },
+      { img:'photos/torta-vasca.webp', w:885, h:586, name:'Torta vasca', desc:'Estilo San Sebastián: superficie bien caramelizada y centro cremoso.' },
+      { img:'photos/tarta-ricotta.webp', w:790, h:497, name:'Torta de ricota', desc:'Masa sablée dorada con relleno de ricota suave y azúcar impalpable.' }
     ]},
     { name:'Tartas', items:[
-      { img:'n/tartas-estacion.webp', w:805, h:510, name:'Tarta frutal de estación', desc:'Frutas frescas en espiral sobre crema y masa sablée.' },
-      { img:'n/tarta-cerezas.webp', w:847, h:680, name:'Tarta de cerezas', desc:'Cerezas enteras sobre crema, con un toque de azúcar impalpable.' },
-      { img:'n/tarta-frutilla.webp', w:679, h:437, name:'Tarta de frutillas', desc:'Masa sablée, crema y frutillas frescas en abanico.' },
-      { img:'n/tartita-frutillas.webp', s:.7, w:767, h:574, name:'Tartita de frutillas', desc:'La versión individual, con crema y frutillas frescas.' },
-      { img:'n/lemon-pie.webp', w:763, h:797, name:'Lemon pie', desc:'Masa sablée, crema de limón y picos de merengue.' },
-      { img:'n/lemon-pie-veggie.webp', w:686, h:504, name:'Lemon pie vegano', desc:'Crema de limón y flor de merengue, sin ingredientes de origen animal.' },
-      { img:'n/tarta-toffee.webp', w:807, h:812, name:'Tarta toffee', desc:'Ganache de chocolate con rosetas de dulce de leche.' },
-      { img:'n/tarta-patagonica.webp', w:576, h:442, name:'Tarta patagónica', desc:'Masa sablée, mousse de chocolate y moras.' },
-      { img:'n/tarta-frutos-rojos.webp', w:632, h:502, name:'Tarta de frutos rojos', desc:'Versión vegana: frutos rojos, crema vegetal y chocolate.' }
+      { img:'photos/tartas-estacion.webp', w:805, h:510, name:'Tarta frutal de estación', desc:'Frutas frescas en espiral sobre crema y masa sablée.' },
+      { img:'photos/tarta-cerezas.webp', w:847, h:680, name:'Tarta de cerezas', desc:'Cerezas enteras sobre crema, con un toque de azúcar impalpable.' },
+      { img:'photos/tarta-frutilla.webp', w:679, h:437, name:'Tarta de frutillas', desc:'Masa sablée, crema y frutillas frescas en abanico.' },
+      { img:'photos/tartita-frutillas.webp', s:.7, w:767, h:574, name:'Tartita de frutillas', desc:'La versión individual, con crema y frutillas frescas.' },
+      { img:'photos/lemon-pie.webp', w:763, h:797, name:'Lemon pie', desc:'Masa sablée, crema de limón y picos de merengue.' },
+      { img:'photos/lemon-pie-veggie.webp', w:686, h:504, name:'Lemon pie vegano', desc:'Crema de limón y flor de merengue, sin ingredientes de origen animal.' },
+      { img:'photos/tarta-toffee.webp', w:807, h:812, name:'Tarta toffee', desc:'Ganache de chocolate con rosetas de dulce de leche.' },
+      { img:'photos/tarta-patagonica.webp', w:576, h:442, name:'Tarta patagónica', desc:'Masa sablée, mousse de chocolate y moras.' },
+      { img:'photos/tarta-frutos-rojos.webp', w:632, h:502, name:'Tarta de frutos rojos', desc:'Versión vegana: frutos rojos, crema vegetal y chocolate.' }
     ]},
     { name:'Mousses y postres', items:[
-      { img:'n/cheesecake-limon.webp', w:735, h:564, name:'Cheesecake de limón', desc:'Crema de limón sobre base de chocolate, con rodajas de limón.' },
-      { img:'n/cheesecake-limon-mini.webp', w:712, h:789, name:'Mini cheesecake de limón', desc:'Porción individual con crema y limón fresco.' },
-      { img:'n/mousse-frutillas.webp', w:609, h:567, name:'Mousse de frutillas', desc:'Mousse de frutillas sobre base de chocolate, con crema y frutillas.' }
+      { img:'photos/cheesecake-limon.webp', w:735, h:564, name:'Cheesecake de limón', desc:'Crema de limón sobre base de chocolate, con rodajas de limón.' },
+      { img:'photos/cheesecake-limon-mini.webp', w:712, h:789, name:'Mini cheesecake de limón', desc:'Porción individual con crema y limón fresco.' },
+      { img:'photos/mousse-frutillas.webp', w:609, h:567, name:'Mousse de frutillas', desc:'Mousse de frutillas sobre base de chocolate, con crema y frutillas.' }
     ]},
     { name:'Budines', items:[
-      { img:'n/budin-zanahoria.webp', w:780, h:484, name:'Budín de zanahoria y nuez', desc:'Budín húmedo con glaseado y nueces tostadas.' },
-      { img:'n/budin-naranja.webp', w:788, h:513, name:'Budín de naranja', desc:'Glaseado cítrico y cáscaras de naranja confitadas.' },
-      { img:'n/budin-limon-frutos-rojos.webp', w:779, h:503, name:'Budín de limón y frutos rojos', desc:'Relleno de moras, arándanos, frambuesas y frutillas, con glaseado de limón y frutos rojos.' },
-      { img:'n/carrot-cake.webp', w:757, h:900, name:'Carrot cake', desc:'Frosting de queso crema y cáscaras de naranja confitadas.' },
-      { img:'n/budin-chocolate.webp', w:530, h:432, name:'Budín de chocolate', desc:'Cubierto con rosetas de crema de chocolate.' }
+      { img:'photos/budin-zanahoria.webp', w:780, h:484, name:'Budín de zanahoria y nuez', desc:'Budín húmedo con glaseado y nueces tostadas.' },
+      { img:'photos/budin-naranja.webp', w:788, h:513, name:'Budín de naranja', desc:'Glaseado cítrico y cáscaras de naranja confitadas.' },
+      { img:'photos/budin-limon-frutos-rojos.webp', w:779, h:503, name:'Budín de limón y frutos rojos', desc:'Relleno de moras, arándanos, frambuesas y frutillas, con glaseado de limón y frutos rojos.' },
+      { img:'photos/carrot-cake.webp', w:757, h:900, name:'Carrot cake', desc:'Frosting de queso crema y cáscaras de naranja confitadas.' },
+      { img:'photos/budin-chocolate.webp', w:530, h:432, name:'Budín de chocolate', desc:'Cubierto con rosetas de crema de chocolate.' }
     ]},
     { name:'Pequeños', items:[
-      { img:'n/brownie.webp', w:804, h:521, name:'Brownie', desc:'Con dulce de leche, merengue y flores comestibles.' },
-      { img:'n/cookie-kinder.webp', w:760, h:665, name:'Cookie Kinder', desc:'Masa de vainilla con chocolate Kinder y hilos de chocolate.' },
-      { img:'n/cookie-pistacho.webp', w:712, h:496, name:'Cookie de pistacho', desc:'Rellena de chocolate blanco y cubierta con pistachos.' },
-      { img:'n/cookie-nutella.webp', w:900, h:566, name:'Cookie de Nutella', desc:'Masa dorada con centro de Nutella.' }
+      { img:'photos/brownie.webp', w:804, h:521, name:'Brownie', desc:'Con dulce de leche, merengue y flores comestibles.' },
+      { img:'photos/cookie-kinder.webp', w:760, h:665, name:'Cookie Kinder', desc:'Masa de vainilla con chocolate Kinder y hilos de chocolate.' },
+      { img:'photos/cookie-pistacho.webp', w:712, h:496, name:'Cookie de pistacho', desc:'Rellena de chocolate blanco y cubierta con pistachos.' },
+      { img:'photos/cookie-nutella.webp', w:900, h:566, name:'Cookie de Nutella', desc:'Masa dorada con centro de Nutella.' }
     ]}
   ];
   document.getElementById('groups').innerHTML = groups.map(g => `
     <div class="group"><h3>${g.name}</h3><div class="grid">${g.items.map(i => `
       <article class="item">
-        <div class="pic"><img class="${i.full ? 'full' : 'photo' + (i.old ? ' old' : '') + (i.edge ? ' edge' : '')}" src="img/${i.img}"${i.s ? ` style="max-width:${i.s*100}%;max-height:${i.s*100}%"` : ''} alt="${i.name}" width="${i.w}" height="${i.h}" loading="lazy"></div>
+        <div class="pic"><img class="${i.full ? 'full' : 'photo' + (i.edge ? ' edge' : '')}" src="img/${i.img}"${i.s ? ` style="max-width:${i.s*100}%;max-height:${i.s*100}%"` : ''} alt="${i.name}" width="${i.w}" height="${i.h}" loading="lazy"></div>
         <h3>${i.name}</h3>
         <p>${i.desc}</p>
       </article>`).join('')}</div></div>`).join('');
